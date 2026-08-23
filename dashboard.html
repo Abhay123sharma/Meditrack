@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — MedicineTracker</title>
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+
+<body class="dash-body">
+
+  <aside class="sidebar">
+    <h2 class="side-title">MEDTRAC</h2>
+
+    <div class="side-links">
+      <a href="dashboard.html" class="active">Dashboard</a>
+      <a href="mymedicines.html">My Medicines</a>
+      <a href="reminder.html">Reminders</a>
+      <a href="profile.html">Profile</a>
+      <button id="btnLogout" class="logout-btn">Logout</button>
+    </div>
+  </aside>
+
+  <main class="main-area">
+    <h1 class="dash-title">Dashboard</h1>
+
+    <p class="muted">Logged in as: <b id="userEmail"></b></p>
+
+    <section class="card add-section">
+      <h3>Add New Medicine</h3>
+
+      <input id="medName" type="text" placeholder="Medicine Name" class="input" />
+      <input id="med-qty" type="text" placeholder="Dosage (Ex: 500mg)" class="input" />
+
+      <select id="timeType" class="input">
+        <option value="1">Once a Day</option>
+        <option value="2">Twice a Day</option>
+        <option value="3">Three Times (Morning, Afternoon, Night)</option>
+      </select>
+
+      <div id="timeInputs" class="time-row"></div>
+
+      <button id="addMed" class="btn">Add Medicine</button>
+    </section>
+
+    <h2>Your Medicines</h2>
+    <div id="medList" class="med-list"></div>
+
+    <section class="card">
+      <label>
+        <input type="checkbox" id="soundCheck" /> Sound Alert
+      </label>
+      <button id="enableNotif" class="btn small">Enable Notifications</button>
+      <audio id="beep" src="beep.mp3"></audio>
+    </section>
+  </main>
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+  <script src="app.js"></script>
+  <script src="auth.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Reminders — MedicineTracker</title>
+
+  <link rel="stylesheet" href="dashboard.css" />
+</head>
+
+<body class="dash-body">
+
+  <aside class="sidebar">
+    <h2 class="side-title">MEDTRAC</h2>
+
+    <div class="side-links">
+      <a href="dashboard.html">Dashboard</a>
+      <a href="mymedicines.html">My Medicines</a>
+      <a class="active" href="reminder.html">Reminders</a>
+      <a href="profile.html">Profile</a>
+      
+    </div>
+
+    <button class="logout-btn" onclick="auth.signOut()">Logout</button>
+  </aside>
+
+  <main class="main-area">
+
+    <h1 class="dash-title">Reminder History</h1>
+    <p class="muted">All reminders saved automatically from dashboard</p>
+
+    <div class="card">
+      <div id="remList" class="med-list"></div>
+    </div>
+
+  </main>
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+  <script src="app.js"></script>
+  <script src="auth.js"></script>
+  <script src="reminder.js"></script>
+
+</body>
+</html>

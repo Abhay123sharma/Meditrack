@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard — My Medicines</title>
+  <link rel="stylesheet" href="style.css">
+  
+  
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Poppins, sans-serif;
+      background: linear-gradient(135deg, #dfe9f3, #f9fbff);
+    }
+
+    .nav {
+      background: #ffffff;
+      padding: 18px 35px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 26px;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .logout-btn {
+      background-color: #ff6b6b;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 30px auto;
+      background: rgba(255,255,255,0.85);
+      backdrop-filter: blur(10px);
+      padding: 30px;
+      border-radius: 14px;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    }
+
+    .title {
+      font-size: 22px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+
+    .form-row {
+      display: flex;
+      gap: 15px;
+    }
+
+    .input {
+      width: 100%;
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #cccccc;
+      font-size: 14px;
+    }
+
+    .add-btn {
+      background: #1a73e8;
+      padding: 11px 18px;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .medicine-list {
+      margin-top: 25px;
+    }
+
+    .medicine-card {
+      background: white;
+      padding: 15px;
+      border-radius: 10px;
+      margin-bottom: 12px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .delete-btn {
+      background: red;
+      color: white;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="nav">
+    <div class="logo">💊 My Medicines</div>
+    <button id="logoutBtn" class="logout-btn">Logout</button>
+  </div>
+
+  <div class="container">
+    <div class="title">Add Your Medicines</div>
+
+    <div class="form-row">
+      <input id="medicineName" class="input" type="text" placeholder="Medicine Name">
+      <input id="medicineDosage" class="input" type="text" placeholder="Dosage (e.g. 1 tablet)">
+      <input id="medicineTime" class="input" type="time">
+      <button class="add-btn" id="addBtn">Add</button>
+    </div>
+
+    <div id="medicineList" class="medicine-list">
+    </div>
+
+  </div>
+
+  <script src="auth.js"></script>
+  <script src="app.js"></script>
+
+</body>
+</html>

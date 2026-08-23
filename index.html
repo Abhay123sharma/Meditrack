@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>MedicineTracker — Home</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav class="navbar glass topbar">
+    <a class="logo-container" href="index.html">
+      <svg class="logo-icon" viewBox="0 0 100 100"><circle cx="50" cy="50" r="40" fill="#ff6600"/><circle cx="50" cy="50" r="10" fill="#fff"/></svg>
+      <h1 class="logo-text">MED<span>TRAC</span></h1>
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="login.html">Login</a></li>
+      <li><a href="signup.html" class="btn small">Sign up</a></li>
+    </ul>
+  </nav>
+
+<header class="hero advanced-hero parallax-bg"
+style="--bg:url(https://static.vecteezy.com/system/resources/previews/006/712/985/non_2x/abstract-health-medical-science-healthcare.jpg)">
+
+  <div class="hero-overlay"></div>
+
+  <div class="hero-inner">
+    <h2>Keep your medicines on time</h2>
+    <p>Simple. Reliable. Manage all your reminders effortlessly.</p>
+    <div class="cta-row">
+      <a href="signup.html" class="btn">Get Started</a>
+      <a href="login.html" class="btn ghost">I already have an account</a>
+    </div>
+  </div>
+</header>
+
+  <section id="features" class="container cards">
+    <article class="card">
+      <h3>Login / Signup</h3>
+      <p>Secure sign in using Firebase — so each user has separate data.</p>
+    </article>
+    <article class="card">
+      <h3>Per-user Medicines</h3>
+      <p>Medicines are stored in Firestore under users/{uid}/medicines.</p>
+    </article>
+    <article class="card">
+      <h3>Notifications</h3>
+      <p>Browser notifications + sound while the page runs (or background tab).</p>
+    </article>
+  </section>
+
+  <footer>
+  Created by us · © 2025 MedicineTracker
+</footer>
+
+<script>
+  document.addEventListener("mousemove", function(e) {
+    const x = (e.clientX / window.innerWidth) * 20; 
+    const y = (e.clientY / window.innerHeight) * 20;
+
+    const bg = document.querySelector(".parallax-bg");
+    if(bg){
+      bg.style.backgroundPosition = `${50 - x}% ${50 - y}%`;
+    }
+  });
+</script>
+</body>
+</html>

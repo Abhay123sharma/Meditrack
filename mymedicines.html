@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Medicines — MedTrack</title>
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body class="dash-body">
+
+    <div class="sidebar">
+        <div class="side-title">MEDTRAC</div>
+
+        <div class="side-links">
+            <a href="dashboard.html">Dashboard</a>
+            <a href="mymedicines.html" class="active">My Medicines</a>
+            <a href="reminder.html">Reminders</a>
+            <a href="profile.html">Profile</a>
+        </div>
+
+        <button class="logout-btn" onclick="logout()">Logout</button>
+    </div>
+
+    <div class="main-area">
+        <h1 class="dash-title">My Medicines</h1>
+        <p class="muted">Keep track of medicines you currently have.</p>
+
+        <div class="card">
+            <h3 style="color:white; margin-bottom:15px;">Add Medicine to Stock</h3>
+
+            <input type="text" id="medName" class="input" placeholder="Medicine Name">
+            <input type="text" id="med-qty" class="input" placeholder="Total Tablets">
+            <input type="text" id="med-notes" class="input" placeholder="Notes (optional)">
+
+            <button class="btn" onclick="addMedicine()">Add to List</button>
+        </div>
+
+        <div id="med-list" class="med-list"></div>
+    </div>
+
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.1/firebase-firestore.js"></script>
+
+    <script src="app.js"></script>
+    <script src="auth.js"></script>
+    <script src="mymedicines.js"></script>
+
+</body>
+</html>
